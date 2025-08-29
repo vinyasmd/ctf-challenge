@@ -1,0 +1,3 @@
+record_id,redacted_data_json,is_pii
+1,"{""name"": ""vXXX"", ""email"": ""viXXX@example.com"", ""phone"": ""98XXXXXX10""}",True
+2,"{""name"": ""bXXX"", ""email"": ""bhXXX@example.com"", ""phone"": ""91XXXXXX89""}",True

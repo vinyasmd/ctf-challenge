@@ -1,0 +1,4 @@
+record_id,Data_json
+1,"{""name"": ""vinyas"", ""email"": ""vinyas@example.com"", ""phone"": ""9876543210""}"
+2,"{""name"": ""bharath"", ""email"": ""bharath@example.com"", ""phone"": ""9123456789""}"
+
